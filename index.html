@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Shape</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="container nav">
+      <h1>Personal <span>Shape</span></h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="hero">
+      <h3>CREATIVE DESIGNER</h3>
+      <h1>Transforming Ideas<br>Into Beautiful Experiences</h1>
+      <p>I craft digital experiences that captivate, engage, and inspire through thoughtful design and innovative solutions</p>
+      <a href="#" class="btn">Explore My Work</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="./assests/smiling-girl-computer-desktop.jpg" alt="Designer" />
+        <div class="about-text">
+          <h3>Passionate about creating meaningful digital experiences</h3>
+          <p>
+            With over 5 years of experience in digital design, I specialize in creating user-centered solutions that bridge the gap between functionality and aesthetics.
+          </p>
+          <div class="tags">
+            <span>UI/UX Design</span>
+            <span>Web Development</span>
+            <span>Brand Identity</span>
+            <span>Motion Graphics</span>
+            <span>Prototyping</span>
+            <span>Design Systems</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work Section -->
+  <section class="work">
+    <div class="container">
+      <h2>Featured Work</h2>
+      <div class="work-grid">
+        <div class="card">
+          <img src="./assests/working-business-women.jpg" alt="E-commerce" />
+          <h3>E-commerce Platform</h3>
+          <p>Modern e-commerce solution focused on UX and performance.</p>
+        </div>
+        <div class="card">
+          <img src="./assests/computer-desk-stickers.jpg" alt="Brand System" />
+          <h3>Brand Identity System</h3>
+          <p>Complete redesign for a tech startup's visual branding.</p>
+        </div>
+        <div class="card">
+          <img src="./assests/curved-display-pinky-girl.jpg" alt="App Design" />
+          <h3>Mobile App Design</h3>
+          <p>Fitness app UI with accessibility and gamification.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <div class="container">
+      <h2>Let's Work Together</h2>
+      <p>Let's discuss how we can create something amazing together.</p>
+      <form>
+        <input type="text" placeholder="Your full name" required />
+        <input type="email" placeholder="your.email@example.com" required />
+        <input type="text" placeholder="What's this about?" />
+        <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Personal Shape. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </footer>
+  <script >// Mobile menu toggle
+const menuToggle = document.getElementById('menu-toggle');
+const navMenu = document.getElementById('nav-menu');
+
+menuToggle.addEventListener('click', () => {
+  navMenu.classList.toggle('active');
+});
+
+// Form validation
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const name = form.elements[0].value.trim();
+  const email = form.elements[1].value.trim();
+  const subject = form.elements[2].value.trim();
+  const message = form.elements[3].value.trim();
+
+  if (!name || !email || !message) {
+    alert("Please fill in all required fields.");
+    return;
+  }
+
+  // Simulate success
+  alert("Message sent successfully!");
+  form.reset();
+});
+</script>
+</body>
+
+</html>
